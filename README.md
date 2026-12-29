@@ -1,0 +1,1 @@
+Isto era pra ser um projeto que tinha criado de performance de pc, nao dei continuidade por preguiça, a ideia e que com um click vc tira tudo que pesa seu pc para ele ficar um pouco melhor, principalmente para pcs bomba.
